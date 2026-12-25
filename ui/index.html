@@ -1324,7 +1324,7 @@
             <span class="rp-head-rule"></span>
           </header>
 
-          <!-- The permanent home for the four in-game settings. The welcome
+          <!-- The permanent home for the in-game settings. The welcome
                modal shows them once and is dismissable on purpose (nothing
                should trap someone on first launch), so anyone who clicked
                past it needs somewhere to find them again -- and this sits
@@ -1344,7 +1344,7 @@
           <div class="setting-row" style="padding: 14px; flex-wrap: wrap;">
             <div>
               <div class="setting-label">Health Check</div>
-              <div class="setting-desc">Verifies capture, input, permissions, display scale, reference images and OCR in one pass. It cannot see inside Roblox -- the four settings above are still on you.</div>
+              <div class="setting-desc">Verifies capture, input, permissions, display scale, reference images and OCR in one pass. It cannot see inside Roblox -- the settings above are still on you.</div>
             </div>
             <button id="btn-health-check" onclick="runHealthCheck(this)" class="text-xs font-semibold px-3 py-1.5 rounded-lg border flex-shrink-0 settings-action-btn" style="color: var(--teal); border-color: var(--border);">Run</button>
             <!-- Filled by runHealthCheck -- the verdict alone ("Issues
@@ -2093,26 +2093,12 @@
         </p>
 
         <!-- ============ In-game Roblox settings ============
-             Split out from the list below on purpose. Everything below is
-             about the computer and is verifiable by Health Check; these
-             four are inside Roblox, only the player can set them, and
-             nothing in the app can see or check them. They were missing
-             from this modal entirely, which is why "it walks to the wrong
-             spot / won't place" kept arriving as a macro bug.
-
-             Each carries its own reason -- a checklist people understand is
-             one they follow. The sprint line especially: the shipped walk
-             paths in Paths/defaults are bare key timings with no sprint
-             flag (see core/paths.py replay_events, which only holds Shift
-             when a block explicitly asks), so they were recorded at sprint
-             speed and only reach their spot at sprint speed. -->
-        <!-- ============ In-game Roblox settings ============
              Rendered by app.js renderIngameChecklist from INGAME_REQUIREMENTS,
              not written out here, because the identical list also appears in
              Settings > Debug. Two hand-maintained copies drift; one source
              cannot.
 
-             Split out from the machine-side list below on purpose: these four
+             Split out from the machine-side list below on purpose: these
              live inside Roblox, only the player can set them, and nothing in
              the app can read or verify them -- Health Check cannot see into
              the game. They were missing from this modal entirely, which is

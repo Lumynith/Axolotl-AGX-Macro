@@ -3873,7 +3873,7 @@ class Api:
         webbrowser.open(updater.RELEASES_PAGE_URL)
         return {"ok": True}
 
-    YOUTUBE_CHANNEL_URL = "https://www.youtube.com/@Cweamya/videos"
+    YOUTUBE_CHANNEL_URL = "https://www.youtube.com/@Lumynith"
     # Where people share routines with each other. The Examples picker points
     # at it, since only a handful can reasonably ship with the app.
     COMMUNITY_URL = "https://discord.gg/creams"

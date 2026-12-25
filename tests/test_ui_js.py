@@ -950,19 +950,19 @@ def _js(body, pre="", confirmed="{}"):
     return (_CHECKLIST % (arr, confirmed)) + pre + body
 
 
-def test_all_four_settings_render_with_a_reason(tmp_path):
+def test_every_setting_renders_with_a_reason(tmp_path):
     out = run_js(_js("""
       renderIngameChecklist('onboarding-ingame');
       console.log(JSON.stringify({ html: html['onboarding-ingame'].innerHTML }));
     """), tmp_path)
     body = out["html"]
     for name, value, reason in [("UI Scale", "1", "captured at 1"),
-                                ("Auto Sprint", "On", "sprint speed"),
                                 ("Show Match and Rewards", "Off", "covers"),
                                 ("Auto Vote Start", "Off", "votes")]:
         assert name in body, f"{name} missing"
         assert f"<b>{value}</b>" in body, f"{name} does not state its required value"
         assert reason in body, f"{name} states no reason -- a checklist people don't understand is one they skip"
+    assert "Sprint" not in body
 
 
 def test_the_welcome_and_settings_copies_are_identical(tmp_path):
@@ -981,11 +981,11 @@ def test_ticking_persists_and_updates_both_copies(tmp_path):
     settings file came back byte-identical."""
     out = run_js(_js("""
       renderAllIngameChecklists();
-      toggleIngameCheck('auto_sprint').then(() => console.log(JSON.stringify({
+      toggleIngameCheck('match_rewards').then(() => console.log(JSON.stringify({
         saved, checkedInWelcome: (html['onboarding-ingame'].innerHTML.match(/class="checked"/g) || []).length,
         checkedInDebug: (html['debug-ingame'].innerHTML.match(/class="checked"/g) || []).length })));
     """), tmp_path)
-    assert out["saved"] == [["ingame_confirmed", {"auto_sprint": True}]]
+    assert out["saved"] == [["ingame_confirmed", {"match_rewards": True}]]
     assert out["checkedInWelcome"] == 1 and out["checkedInDebug"] == 1
 
 
@@ -1003,7 +1003,7 @@ def test_a_saved_tick_comes_back_checked(tmp_path):
     out = run_js(_js("""
       renderIngameChecklist('onboarding-ingame');
       console.log(JSON.stringify({ checked: (html['onboarding-ingame'].innerHTML.match(/class="checked"/g) || []).length }));
-    """, confirmed="{ auto_sprint: true, ui_scale: true }"), tmp_path)
+    """, confirmed="{ auto_vote: true, ui_scale: true }"), tmp_path)
     assert out["checked"] == 2
 
 

@@ -1563,15 +1563,10 @@ async function runCameraSetup2(btn) {
 // hand-maintained copies of the same list drift apart, one source cannot.
 //
 // `why` is not decoration. A checklist people understand is one they
-// follow, and the sprint line is the load-bearing example: the built-in
-// walk paths in Paths/defaults are bare key timings with no sprint flag
-// (core/paths.py replay_events only holds Shift when a block asks), so they
-// were recorded at sprint speed and only reach their spot at sprint speed.
+// follow.
 const INGAME_REQUIREMENTS = [
   { key: 'ui_scale', name: 'UI Scale', value: '1',
     why: 'Every reference image was captured at 1. At any other scale the macro is hunting for buttons that are the wrong size.' },
-  { key: 'auto_sprint', name: 'Auto Sprint', value: 'On',
-    why: 'The built-in walk paths are timed for sprint speed. With this off your character stops short, and units place in the wrong spot or not at all.' },
   { key: 'match_rewards', name: 'Show Match and Rewards', value: 'Off',
     why: 'It covers the part of the screen the macro reads after a match.' },
   { key: 'auto_vote', name: 'Auto Vote Start', value: 'Off',

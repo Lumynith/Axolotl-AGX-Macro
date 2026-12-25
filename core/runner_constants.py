@@ -324,7 +324,7 @@ REJOIN_DEEPLINK = f"roblox://experiences/start?placeId={PLACE_ID}"
 # and the creator's YouTube.
 DISCORD_INVITE_URL = "https://discord.gg/cgua6CZDst"
 GITHUB_REPO_URL = "https://github.com/Lumynith/Axolotl-AGX-Macro"
-YOUTUBE_URL = "https://www.youtube.com/@Cweamya"
+YOUTUBE_URL = "https://www.youtube.com/@Lumynith"
 REJOIN_TIMEOUT = 90.0  # relaunching Roblox from scratch can take a while
 REJOIN_POLL_INTERVAL = 2.0
 
