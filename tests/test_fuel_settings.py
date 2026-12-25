@@ -32,20 +32,15 @@ def test_first_enable_is_due_immediately_and_persists(monkeypatch, tmp_path):
     assert reloaded.get_fuel_settings()["resources"]["resource_drill"]["due"] is True
 
 
-def test_default_fuel_paths_are_shipped_and_nonempty(monkeypatch, tmp_path):
+def test_default_fuel_path_names(monkeypatch, tmp_path):
+    """Only the names are defaults -- Axolotl ships no recorded fuel routes."""
     api = _api(monkeypatch, tmp_path)
-    empty_user_paths = tmp_path / "Paths"
-    empty_user_paths.mkdir()
-    monkeypatch.setattr(paths, "PATHS_DIR", str(empty_user_paths))
-
     configured = api.get_fuel_settings()["paths"]
     assert configured == {
         "hub_to_resource_drill": "Auto Fuel - Hub to Resource Drill",
         "hub_to_gold_mine": "Auto Fuel - Hub to Gold Mine",
         "resource_drill_to_gold_mine": "Auto Fuel - Resource Drill to Gold Mine",
     }
-    for path_name in configured.values():
-        assert paths.load_path(path_name)["events"]
 
 
 def test_max_success_starts_eight_hour_timer_and_reset_makes_due(monkeypatch, tmp_path):

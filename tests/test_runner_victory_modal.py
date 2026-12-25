@@ -79,14 +79,12 @@ def test_result_obtainment_modal_stops_after_two_failed_closes(monkeypatch):
 @pytest.mark.parametrize(
     ("name", "filename"),
     (
-        ("victory", "victory_current.png"),
         ("result_modal_close", "result_modal_close.png"),
-        ("leave_stage", "leave_stage_live.png"),
         ("return", "return_live.png"),
     ),
 )
 @pytest.mark.parametrize("scale", (0.85, 1.15))
-def test_victory_recovery_assets_cover_fifteen_percent_scale_shift(name, filename, scale):
+def test_result_modal_assets_cover_fifteen_percent_scale_shift(name, filename, scale):
     path = next(
         candidate
         for candidate in vision.template_variant_paths(name)
@@ -114,3 +112,19 @@ def test_victory_recovery_assets_cover_fifteen_percent_scale_shift(name, filenam
 
     assert match is not None
     assert match["score"] >= vision.DEFAULT_THRESHOLD
+
+
+@pytest.mark.parametrize("name", ("victory", "leave_stage"))
+@pytest.mark.parametrize("scale", vision.SCALE_FACTORS)
+def test_every_result_screen_crop_is_found_across_the_searched_scales(name, scale):
+    crops = vision.template_variant_paths(name)
+    assert crops, f"no reference image for {name}"
+    for path in crops:
+        template = cv2.imread(path, cv2.IMREAD_GRAYSCALE)
+        scaled = cv2.resize(template, None, fx=scale, fy=scale,
+                            interpolation=cv2.INTER_AREA if scale < 1 else cv2.INTER_LINEAR)
+        frame = np.zeros((300, 500), dtype=np.uint8)
+        height, width = scaled.shape
+        frame[10:10 + height, 10:10 + width] = scaled
+        match = vision.find_in_gray_multiscale(frame, name)
+        assert match is not None, f"{Path(path).name} not found at {scale}x"
