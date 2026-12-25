@@ -1,0 +1,55 @@
+{
+  "name": "City Z",
+  "events": [
+    {
+      "t": 0.0,
+      "key": "w",
+      "state": "down"
+    },
+    {
+      "t": 0.424,
+      "key": "w",
+      "state": "up"
+    },
+    {
+      "t": 0.971,
+      "key": "a",
+      "state": "down"
+    },
+    {
+      "t": 1.456,
+      "key": "a",
+      "state": "up"
+    },
+    {
+      "t": 1.883,
+      "key": "w",
+      "state": "down"
+    },
+    {
+      "t": 3.25,
+      "key": "w",
+      "state": "up"
+    },
+    {
+      "t": 3.553,
+      "key": "d",
+      "state": "down"
+    },
+    {
+      "t": 10.33,
+      "key": "d",
+      "state": "up"
+    },
+    {
+      "t": 10.663,
+      "key": "w",
+      "state": "down"
+    },
+    {
+      "t": 11.574,
+      "key": "w",
+      "state": "up"
+    }
+  ]
+}

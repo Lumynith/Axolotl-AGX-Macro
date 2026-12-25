@@ -1,0 +1,35 @@
+{
+  "name": "Kassen",
+  "events": [
+    {
+      "t": 0.0,
+      "key": "s",
+      "state": "down"
+    },
+    {
+      "t": 0.395,
+      "key": "s",
+      "state": "up"
+    },
+    {
+      "t": 0.668,
+      "key": "d",
+      "state": "down"
+    },
+    {
+      "t": 1.792,
+      "key": "d",
+      "state": "up"
+    },
+    {
+      "t": 1.974,
+      "key": "s",
+      "state": "down"
+    },
+    {
+      "t": 9.026,
+      "key": "s",
+      "state": "up"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Xyrus Academy",
+  "events": [
+    {
+      "t": 0.0,
+      "key": "w",
+      "state": "down"
+    },
+    {
+      "t": 3.893,
+      "key": "w",
+      "state": "up"
+    }
+  ]
+}

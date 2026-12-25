@@ -1,0 +1,25 @@
+{
+  "name": "Nazarick",
+  "events": [
+    {
+      "t": 0.0,
+      "key": "s",
+      "state": "down"
+    },
+    {
+      "t": 5.839,
+      "key": "s",
+      "state": "up"
+    },
+    {
+      "t": 5.9,
+      "key": "a",
+      "state": "down"
+    },
+    {
+      "t": 6.598,
+      "key": "a",
+      "state": "up"
+    }
+  ]
+}
