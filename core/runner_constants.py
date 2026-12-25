@@ -322,7 +322,7 @@ REJOIN_DEEPLINK = f"roblox://experiences/start?placeId={PLACE_ID}"
 # Project links surfaced as link buttons on the match-result webhook (see
 # runner._send_result_webhook) -- the community Discord, the source repo,
 # and the creator's YouTube.
-DISCORD_INVITE_URL = "https://discord.gg/cgua6CZDst"
+DISCORD_INVITE_URL = "https://discord.gg/XCyhuzarQx"
 GITHUB_REPO_URL = "https://github.com/Lumynith/Axolotl-AGX-Macro"
 YOUTUBE_URL = "https://www.youtube.com/@Lumynith"
 REJOIN_TIMEOUT = 90.0  # relaunching Roblox from scratch can take a while

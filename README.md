@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/FwU6ppjKNf">Discord</a> · <a href="https://www.youtube.com/@Lumynith">YouTube</a> · <a href="https://github.com/Lumynith/Axolotl-AGX-Macro/releases/latest">Download</a>
+  <a href="https://discord.gg/XCyhuzarQx">Discord</a> · <a href="https://www.youtube.com/@Lumynith">YouTube</a> · <a href="https://github.com/Lumynith/Axolotl-AGX-Macro/releases/latest">Download</a>
 </p>
 
 > Looking for an **Anime Guardians auto farm bot**, **Anime Guardians macro**, or a way to **auto raid / auto story farm** in Anime Guardians on Roblox? You're in the right place.

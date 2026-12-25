@@ -3876,7 +3876,7 @@ class Api:
     YOUTUBE_CHANNEL_URL = "https://www.youtube.com/@Lumynith"
     # Where people share routines with each other. The Examples picker points
     # at it, since only a handful can reasonably ship with the app.
-    COMMUNITY_URL = "https://discord.gg/creams"
+    COMMUNITY_URL = "https://discord.gg/XCyhuzarQx"
 
     def open_youtube_channel(self) -> dict:
         # The one-time subscribe prompt's button -- opens the creator's

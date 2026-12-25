@@ -13,7 +13,7 @@ Cream's Macro for Anime Expeditions, which Axolotl is based on.
 - **Raid** now uses the same four maps as Story, and the same walk paths. Record one named `<map> Act2` to give a single Act its own.
 - **Dimension Trial** and **Elemental Rift** are locked as "Coming soon" for now.
 - **Challenge** (Daily and Regular) is locked as "Coming soon" for now.
-- The first-run checklist no longer asks for Auto Sprint, and the YouTube links go to **@Lumynith**.
+- The first-run checklist no longer asks for Auto Sprint, and the YouTube and Discord links go to Lumynith's.
 - Updates now come from **Lumynith/Axolotl-AGX-Macro**.
 - Default click positions and walk paths are set for Anime Guardians.
 - Renamed to **Axolotl**, for **Anime Guardians**. Auto-rejoin and Launch Roblox now open Anime Guardians X.
