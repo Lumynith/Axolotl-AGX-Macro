@@ -1,11 +1,9 @@
 # Changelog
 
-All notable changes to Anime Expeditions (Cream's Macro) are documented here.
+All notable changes to Axolotl are documented here. Versions before 1.0.0 are from
+Cream's Macro for Anime Expeditions, which Axolotl is based on.
 
-## [Unreleased]
-
-### New
-- **Dimension Trial** and **Elemental Rift** Task Queue modes: Play -> gamemode card -> Select Stage -> Start. Neither ships a reference crop; add `dimension_trial` / `elemental_rift` in Settings > General > Image Manager.
+## [1.0.0] - 2026-12-24
 
 ### Changed
 - **Place Unit** clicks exactly on the saved spot, with a slower hover and click. The white-tile search is now an opt-in **Search Tile** button.
