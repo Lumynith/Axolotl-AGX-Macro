@@ -3,6 +3,11 @@
 All notable changes to Axolotl are documented here. Versions before 1.0.0 are from
 Cream's Macro for Anime Expeditions, which Axolotl is based on.
 
+## [1.0.1] - 2026-12-25
+
+### Changed
+- **Place Unit** waits longer before and while checking that a unit was placed.
+
 ## [1.0.0] - 2026-12-24
 
 ### Changed

@@ -389,8 +389,8 @@ QUICK_PLACE_SHIFT = False
 # Placement click pacing (see _place_click) -- raise these if clicks still don't register.
 PLACE_HOVER_SETTLE = 0.3  # cursor rests on the spot this long before the click
 PLACE_CLICK_HOLD = 0.15   # how long the mouse button stays down
-PLACE_UNIT_CLICK_SETTLE = 0.5   # lets the placement actually register before the next check
-PLACE_UNIT_VERIFY_TIMEOUT = 2.0
+PLACE_UNIT_CLICK_SETTLE = 1.0   # lets the placement actually register before the next check
+PLACE_UNIT_VERIFY_TIMEOUT = 3.0
 PLACE_UNIT_VERIFY_ATTEMPTS = 3  # search-then-click retried up to this many times before giving up on verifying
 # "Keep Placing" block toggle: re-run the WHOLE select->find->click->verify
 # sequence (not just re-click a spot) until unit_exist confirms, capped so a
