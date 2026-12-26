@@ -18,7 +18,6 @@
     <img src="https://img.shields.io/github/downloads/Lumynith/Axolotl-AGX-Macro/total?style=flat-square&color=green" alt="Downloads">
   </a>
   <a href="https://github.com/Lumynith/Axolotl-AGX-Macro/actions/workflows/ci.yml">
-    <img src="https://github.com/Lumynith/Axolotl-AGX-Macro/actions/workflows/ci.yml/badge.svg" alt="CI">
   </a>
   <a href="LICENSE">
     <img src="https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square" alt="License: MIT">
